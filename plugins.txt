@@ -1,0 +1,5 @@
+github
+mstest
+workflow-aggregator
+docker-build-publish
+configuration-as-code

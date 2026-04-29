@@ -1,0 +1,14 @@
+jenkins:
+  systemMessage: "Jenkins configured automatically"
+  numExecutors: 2
+
+securityRealm:
+  local:
+    allowsSignup: false
+    users:
+      - id: "elnhas"
+        password: "0123"
+
+authorizationStrategy:
+  loggedInUsersCanDoAnything:
+    allowAnonymousRead: false
